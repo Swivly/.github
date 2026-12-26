@@ -15,7 +15,6 @@ is a plain JSON value you can edit by hand.
 ## Projects
 
 - **[swivly](https://github.com/Swivly/swivly)** — the browser (Rust, MIT).
-- **[.github](https://github.com/Swivly/.github)** — this profile.
 
 ## Get involved
 
